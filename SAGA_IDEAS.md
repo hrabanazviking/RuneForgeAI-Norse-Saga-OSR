@@ -91,3 +91,15 @@ No new qualifying proposal in the dated review.
 Default branch `main` at [`6610e09baaba`](https://github.com/hrabanazviking/RuneForgeAI-Norse-Saga-OSR/tree/6610e09baaba702aef91bec669bcda0654910910); active.
 
 No new qualifying proposal in the dated review.
+
+## 2026-12-28
+
+Default branch `main` at [`cfef5a9dda2f`](https://github.com/hrabanazviking/RuneForgeAI-Norse-Saga-OSR/tree/cfef5a9dda2f8f60101a17855cf4c6cc263e2e47); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Documentation/research proposal only; checked README or specification at pinned head and cumulative ideas.
+
+1. Editorial only: rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §29 Silver Economy, specify whether conversion to whole XP occurs per treasure item or after pooling silver; compare several synthetic values each below one XP but jointly above one.
+2. Editorial only: rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §30 Ships, define a small conversion worksheet separating narrative vessel identity and crew/cargo constraints from OSE mechanics; test two hypothetical boats sharing mechanical type but different capacities without reproducing sourcebook tables.
+3. Editorial only: rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §31 Magic Items, clarify the effect of an ascending/descending AC display on a positive armor bonus so the numeric sign does not make a protection bonus harmful; verify fictional AC examples without quoting the underlying books.
+
+Limitations: No tests run, no edits. Limited to inspected files and no padding to ten.
