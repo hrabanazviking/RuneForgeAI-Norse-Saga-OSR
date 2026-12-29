@@ -103,3 +103,15 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Documentation
 3. Editorial only: rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §31 Magic Items, clarify the effect of an ascending/descending AC display on a positive armor bonus so the numeric sign does not make a protection bonus harmful; verify fictional AC examples without quoting the underlying books.
 
 Limitations: No tests run, no edits. Limited to inspected files and no padding to ten.
+
+## 2026-12-29
+
+Default branch `main` at [`1a3e2dfe6003`](https://github.com/hrabanazviking/RuneForgeAI-Norse-Saga-OSR/tree/1a3e2dfe600325aed86db756beea457a175f0c2a); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Editorial: NOTICE.md and guide/README inventory; no code.
+
+1. Editorial only: NOTICE.md, attach a compact per-artifact provenance template distinguishing original adaptation, compatibility reference and material with separate terms; verify a fictional conversion sheet can be classified without reproducing protected text.
+2. Editorial only: NOTICE.md, add an explicit local attribution link target and expected license/version when pointing downstream readers to the conversion material; verify local link targets and license identifier consistency.
+3. Editorial only: NOTICE.md, specify how an artifact with a different license is marked at file level so a later contributor does not assume a blanket license; check a fabricated mixed-license manifest.
+
+Limitations: Static proposal-only review; no tests run. Fewer than ten where additional distinct evidence was insufficient.
