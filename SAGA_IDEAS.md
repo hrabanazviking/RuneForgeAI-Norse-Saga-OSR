@@ -115,3 +115,26 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Editorial: NO
 3. Editorial only: NOTICE.md, specify how an artifact with a different license is marked at file level so a later contributor does not assume a blanket license; check a fabricated mixed-license manifest.
 
 Limitations: Static proposal-only review; no tests run. Fewer than ten where additional distinct evidence was insufficient.
+
+
+## 2026-12-30
+
+Default branch `main` at [`8f1c201eecd3`](https://github.com/hrabanazviking/RuneForgeAI-Norse-Saga-OSR/tree/8f1c201eecd33e42df2a2b94e7369c146a6a94c8); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static pinned-source review of rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md (documentation); README and cumulative dated SAGA_IDEAS.md compared including December 29. No execution. Second sample: README.md. Compared prior ledger for these symbols.
+
+1. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §1** — Provide a boundary convention for ability checks modified outside conventional d20 range.
+   - Payoff: Consistent referee rulings.
+   - Check: Toy effective scores below 1 and above 20.
+2. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §3** — Show the combined descending and ascending AC effects for a shield in a single example.
+   - Payoff: Remove ambiguity in the +1 wording.
+   - Check: Check conversions using 19 minus descending AC.
+3. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §5** — Add a units label for both values in movement pairs and a worked terrain conversion.
+   - Payoff: Distinguish base and encounter movement for play.
+   - Check: Check 60'/20' and 120'/40' as equivalent ratios.
+4. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §6** — Define a worked decision example contrasting ordinary background task success and interesting failure.
+   - Payoff: Help new referees apply discretion consistently.
+   - Check: Use fictional routine smithing and time-limited repair examples.
+
+Coverage note: Fewer than ten: additional unique proposals not established by sampled source.
+
