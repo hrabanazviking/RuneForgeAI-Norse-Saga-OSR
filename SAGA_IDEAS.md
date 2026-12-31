@@ -138,3 +138,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static pinned
 
 Coverage note: Fewer than ten: additional unique proposals not established by sampled source.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`7f8146e79e42`](https://github.com/hrabanazviking/RuneForgeAI-Norse-Saga-OSR/tree/7f8146e79e4242edea757e8bd3aa3488e99abd74); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §8** — Add d20 range completeness check to gift table preparation notes
+   - Payoff: Makes later homebrew editing easier
+   - Check: Count each roll 1–20 exactly once
+2. **README.md** — Provide a short index linking the conversion guide and distinguishing sourcebook compatibility from an official rules edition
+   - Payoff: Makes document discoverable without claiming affiliation
+   - Check: Check relative link and label rendering
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
