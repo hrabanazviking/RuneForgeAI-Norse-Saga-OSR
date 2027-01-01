@@ -154,3 +154,25 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Check relative link and label rendering
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`ab3c75610a2a`](https://github.com/hrabanazviking/RuneForgeAI-Norse-Saga-OSR/tree/ab3c75610a2accb42dec13e00ee82dc2d650c735); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §5** — Movement roundtrip worksheet: Add a miniature original movement table that explicitly separates base movement and encounter rate, with unit labels.
+   - Payoff: Reduces table use errors.
+   - Check: Check base value 90 feet corresponds to 30-foot encounter rate..
+2. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §6** — Livelihood ruling examples: Create two original fictional examples distinguishing automatic familiar task and uncertain high-stakes task under background rules.
+   - Payoff: Clarifies optional resolution convention.
+   - Check: Reviewer classifies two circumstances consistently..
+3. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §4** — Monster conversion provenance worksheet: Provide empty conversion worksheet fields for Hit Dice, attack/save mapping and retained special features rather than reproducing protected setting stats.
+   - Payoff: Improves consistency without source reproduction.
+   - Check: Complete with invented creature stats..
+4. **rules/HR1_Vikings_Campaign_Sourcebook_Conversion_Guide.md §8** — Gift interpretation ambiguity register: Document referee choice for multiple situational modifiers, using only original synthetic examples.
+   - Payoff: Distinguishes house rulings from original rules.
+   - Check: Toy check includes two competing modifiers and documented ruling..
+
+Coverage note: 4 qualifying public proposals; bounded sample, no code changes or tests executed.
